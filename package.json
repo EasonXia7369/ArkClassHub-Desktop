@@ -1,11 +1,12 @@
 {
   "name": "@ark/desktop",
   "private": true,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "方舟班级中心 · Windows 桌面端(Electron 壳,前端复用 ../ArkClassHub-Web-main)",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
+    "test": "node test/context-menu.test.js && node test/shortcuts.test.js",
     "build:web": "npm run build --prefix ../ArkClassHub-Web-main && node scripts/copy-web-dist.mjs",
     "dist": "npm run build:web && electron-builder --win nsis"
   },

@@ -17,4 +17,6 @@ contextBridge.exposeInMainWorld('ark', {
   checkWebSync: () => ipcRenderer.invoke('ark:web-sync-check'),
   /** 桌面壳版本号（1.0.3+ 壳提供） */
   version: () => ipcRenderer.invoke('ark:version'),
+  /** 重新加载页面（1.0.6+ 壳提供） */
+  reload: () => ipcRenderer.invoke('ark:reload'),
 })
